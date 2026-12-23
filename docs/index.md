@@ -1,3 +1,7 @@
+---
+seo_title: "anymodbus: Async Modbus RTU Client for Python"
+---
+
 # anymodbus
 
 Async-native Modbus RTU client for Python, built on [AnyIO](https://anyio.readthedocs.io/) and [anyserial](https://github.com/GraysonBellamy/anyserial).
