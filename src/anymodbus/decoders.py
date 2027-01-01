@@ -122,7 +122,7 @@ def decode_float32(
     canonical = _pack_words(words, word_order=word_order, byte_order=byte_order)
     value: float
     (value,) = struct.unpack(">f", canonical)
-    return value
+    return cast("float", value)
 
 
 def encode_float32(
@@ -155,7 +155,7 @@ def decode_float64(
     canonical = _pack_words(words, word_order=word_order, byte_order=byte_order)
     value: float
     (value,) = struct.unpack(">d", canonical)
-    return value
+    return cast("float", value)
 
 
 def encode_float64(
